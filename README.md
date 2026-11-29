@@ -1,74 +1,105 @@
-# Hospital Analytics Dashboard | Power BI
+# Hospital Data Analytics Dashboard
 
 ## Project Overview
-An interactive three-page Power BI dashboard analyzing 10,000 hospital patient records across five departments. The project explores hospital billing revenue, patient volume, visit types, monthly trends and payment methods to support data-driven hospital management decisions.
+
+An end-to-end healthcare data analytics project designed to analyze hospital operations, patient visits, revenue performance, and departmental trends using SQL and Power BI.
+
+The project analyzes 10,000 hospital patient records across five departments to support data-driven decision-making.
 
 ## Business Objectives
-- Monitor hospital revenue and patient volume.
-- Compare department performance and revenue per patient.
-- Analyze monthly trends and payment methods.
-- Explore results using interactive filters.
+
+- Analyze hospital revenue and patient volume.
+- Evaluate department-wise performance.
+- Identify monthly revenue and patient trends.
+- Understand patient visit types and payment methods.
+- Present healthcare insights through interactive dashboards.
 
 ## Tools & Technologies
-- Microsoft Excel / CSV
-- Microsoft Power BI Desktop
-- DAX (Data Analysis Expressions)
 
-## Dataset
-10,000 records and 8 columns: `patient_id`, `visit_date`, `department`, `age`, `gender`, `visit_type`, `payment_mode`, `billing_amount`.
-The report covers January–October 2026. Departments: Cardiology, Emergency, Orthopedics, General Medicine and Pediatrics.
+| Tool | Purpose |
+|---|---|
+| CSV | Source dataset |
+| SQL | Data querying and analysis |
+| Power Query | Data transformation |
+| DAX | Measures and KPI calculations |
+| Power BI | Interactive data visualization |
 
 ## Project Workflow
-Dataset preparation → Power BI import → DAX measures → Data visualization → Interactive slicers → Dashboard validation and export.
+
+1. Data collection
+2. Data preparation
+3. SQL-based data analysis
+4. Data transformation
+5. KPI development using DAX
+6. Interactive dashboard development
+7. Business insights and reporting
+
+## Dashboard Preview
+
+### Page 1 - Hospital Overview
+
+![Hospital Overview](screenshots/Dashboard_Overview.png)
+
+Provides an overall view of hospital revenue, patient volume, visit types, and payment methods.
+
+### Page 2 - Department Analysis
+
+![Department Analysis](screenshots/Department_Analysis.png)
+
+Evaluates departmental performance and compares key healthcare metrics.
+
+### Page 3 - Monthly Analysis
+
+![Monthly Analysis](screenshots/Monthly_Analysis.png)
+
+Analyzes monthly trends in hospital revenue and patient visits.
 
 ## Key Performance Indicators
-| Metric | Value |
-|---|---:|
-| Total patients | 10,000 |
-| Total revenue | ₹6,27,44,160 |
-| OPD patients | 7,456 |
-| IPD patients | 2,544 |
-| Average billing amount | ₹6,274.42 |
-| Maximum billing amount | ₹54,940 |
-| Minimum billing amount | ₹500 |
 
-## Dashboard Previews
-### 1. Hospital Overview
-Seven KPI cards, department revenue comparison, and date, gender and department slicers.
+- Total Revenue
+- Total Patients
+- Department-wise Revenue
+- Patient Volume
+- Monthly Performance Trends
 
-![Hospital Overview](Dashboard_Overview.png)
+## Repository Structure
 
-### 2. Monthly Revenue and Payment Analysis
-Monthly revenue line chart, monthly patient distribution and payment-mode distribution. The exported preview shows an active filter selection and does not represent the full dataset.
-
-![Monthly Analysis](Monthly_Analysis.png)
-
-### 3. Department Performance
-Department-wise patient counts and revenue per patient.
-
-![Department Analysis](Department_Analysis.png)
-
-## Key Insights
-- Cardiology generated the highest total revenue (₹1.54 crore approximately).
-- General Medicine served the most patients (3,432).
-- Cardiology recorded the highest revenue per patient (₹17,444 approximately).
-- OPD accounted for 74.56% of patients, compared with 25.44% for IPD.
-- Pediatrics generated the lowest total revenue (₹70.92 lakh approximately).
-
-## Business Recommendations
-- Review staffing and capacity in high-volume departments such as General Medicine.
-- Investigate the drivers of higher billing in Cardiology and Orthopedics.
-- Monitor monthly patient demand and payment patterns for operational planning.
-- Combine billing data with cost and clinical outcome data before drawing conclusions about profitability or quality of care.
+    hospital-analysis/
+    ├── dataset/
+    ├── sql/
+    ├── power-bi/
+    ├── documentation/
+    ├── screenshots/
+    └── README.md
 
 ## Project Files
-- `Hospital_Analytics.pbix` — interactive Power BI report (if provided).
-- `Hospital_Analytics.pdf` — static dashboard report.
-- `Hospital_Data.csv` — source dataset (if authorized for sharing).
-- Three PNG dashboard previews.
 
-## How to Use
-Open the PBIX file in Power BI Desktop, if available. Use the report slicers to explore department, gender and date filters. Alternatively, view the PDF and dashboard previews in this repository.
+- [Dataset](dataset/)
+- [SQL Queries](sql/)
+- [Power BI Dashboard](power-bi/)
+- [PDF Documentation](documentation/)
+- [Dashboard Screenshots](screenshots/)
 
-## Conclusion
-This project demonstrates KPI development, DAX-based analysis, interactive dashboard design and business insight generation using hospital billing and patient data. Revenue figures represent recorded billing amounts, not verified collections or profit.
+## Skills Demonstrated
+
+- Data Analysis
+- SQL Querying
+- Data Transformation
+- DAX Calculations
+- KPI Development
+- Business Intelligence
+- Data Visualization
+- Analytical Reporting
+
+## Business Value
+
+This dashboard demonstrates how healthcare data can be transformed into meaningful insights to support operational monitoring, financial analysis, and informed business decisions.
+
+## Author
+
+**Balaji AH**
+
+Aspiring Data Analyst | SQL | Excel | Power BI | Python
+
+[GitHub Profile](https://github.com/aaribalaji45-oss)
+
